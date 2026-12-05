@@ -1,0 +1,12 @@
+{
+  "name": "monipix-magic-eraser",
+  "version": "1.0.0",
+  "description": "Surgically erase unwanted objects, watermarks, text, bystanders, and blemishes from photos in chat with Monipix Magic Eraser.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://magic-eraser.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
